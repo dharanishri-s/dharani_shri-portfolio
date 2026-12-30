@@ -1,0 +1,946 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dharani Shri S. — Aspiring Software Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FCB888',
+        'on-primary': '#4E2502',
+        'primary-container': '#C88A5E',
+        'on-primary-container': '#4E2502',
+        'secondary': '#D9C3A3',
+        'on-secondary': '#3C2E18',
+        'secondary-container': '#54442C',
+        'on-secondary-container': '#E7D5BA',
+        'tertiary': '#8FD1DE',
+        'on-tertiary': '#00363D',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#151311',
+        'on-background': '#E7E1DE',
+        'surface': '#151311',
+        'surface-container-lowest': '#100E0C',
+        'surface-container-low': '#1D1B19',
+        'surface-container': '#211F1D',
+        'surface-container-high': '#2C2A27',
+        'surface-container-highest': '#373432',
+        'on-surface': '#E7E1DE',
+        'on-surface-variant': '#D6C3B7',
+        'outline': '#9F8D83',
+        'outline-variant': '#52443B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Refined cinematic entrance & subtle portrait motion */
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes portraitReveal {
+      from {
+        opacity: 0;
+        transform: scale(0.97) translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    @keyframes subtleFloat {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes subtleOrbit {
+      0%, 100% {
+        transform: translate(0px, 0px) rotate(0deg);
+      }
+      50% {
+        transform: translate(6px, -8px) rotate(3deg);
+      }
+    }
+
+    .animate-hero-text {
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .animate-hero-delay-1 {
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both;
+    }
+    .animate-hero-delay-2 {
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both;
+    }
+    .animate-portrait-enter {
+      animation: portraitReveal 1s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+    }
+    .animate-subtle-float {
+      animation: subtleFloat 7s ease-in-out infinite;
+    }
+    .animate-subtle-orbit {
+      animation: subtleOrbit 14s ease-in-out infinite;
+    }
+
+    /* Subtle 3D perspective card tilt */
+    .perspective-stage {
+      perspective: 1100px;
+    }
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 240ms cubic-bezier(0.2, 0, 0, 1), border-color 200ms ease;
+    }
+
+    /* Smooth section entrance & scroll offset */
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: transform 500ms cubic-bezier(0.16, 1, 0.3, 1), opacity 500ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-hero-text,
+      .animate-hero-delay-1,
+      .animate-hero-delay-2,
+      .animate-portrait-enter,
+      .animate-subtle-float,
+      .animate-subtle-orbit {
+        animation: none !important;
+      }
+      .reveal-section {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .tilt-card {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Editorial Navigation -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm">
+          <span class="w-2 h-2 rounded-full bg-primary-container transition-transform duration-state-change group-hover:scale-125" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">Dharani Shri S.</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+          <a href="#education" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Education</a>
+          <a href="#internships" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Internships</a>
+          <a href="#skills" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Skills</a>
+          <a href="#research-projects" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Research &amp; Projects</a>
+          <a href="#certifications" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Certifications</a>
+          <a href="#contact" class="px-gutter-md py-2 rounded-full border border-outline-variant bg-surface-container-low font-label text-label-lg text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" hidden class="md:hidden border-t border-outline-variant bg-surface-container-low px-gutter-lg py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="#about" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">About</a>
+          <a href="#education" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Education</a>
+          <a href="#internships" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Internships</a>
+          <a href="#skills" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Skills</a>
+          <a href="#research-projects" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Research &amp; Projects</a>
+          <a href="#certifications" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Certifications</a>
+          <a href="#contact" class="mobile-nav-link py-2 font-label text-label-lg text-primary" data-design-text-token="label-lg">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- 1. HERO / HOME SECTION -->
+      <section id="home" class="relative overflow-hidden border-b border-outline-variant scroll-mt-20">
+        <!-- Subtle animated architectural background details -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full border border-outline-variant/40 pointer-events-none animate-subtle-orbit" aria-hidden="true"></div>
+        <div class="absolute -bottom-32 -left-24 w-80 h-80 rounded-full border border-outline-variant/30 pointer-events-none animate-subtle-float" aria-hidden="true"></div>
+
+        <div class="relative max-w-6xl mx-auto px-gutter-lg py-section-sm md:py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left Editorial Column -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="flex items-center gap-gutter-sm animate-hero-text">
+                <span class="h-px w-8 bg-primary-container" aria-hidden="true"></span>
+                <span class="font-mono text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">Digital Portfolio · MCA Final Year</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm animate-hero-text">
+                <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface tracking-tight text-balance uppercase" data-design-text-token="display-lg">
+                  DHARANI SHRI S.
+                </h1>
+                <p class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">
+                  Aspiring Software Developer
+                </p>
+              </div>
+
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty animate-hero-delay-1" data-design-text-token="body-lg">
+                Passionate about building practical software solutions through programming, problem-solving and continuous learning.
+              </p>
+
+              <!-- Primary Actions -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm animate-hero-delay-2">
+                <!-- COMPONENT: button-primary -->
+                <a href="#research-projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-primary hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span data-design-text-token="label-lg">Explore My Work</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full border border-outline-variant bg-surface-container-low text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-secondary hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">
+                  <span data-design-text-token="label-lg">Get in Touch</span>
+                </a>
+              </div>
+
+              <!-- Social Links & Career Headline -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs animate-hero-delay-2">
+                <a href="https://linkedin.com/in/s-dharani-shri-1a3b48416" target="_blank" rel="noopener noreferrer" aria-label="Dharani Shri S. on LinkedIn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant bg-surface-container-low text-on-surface-variant transition-transform duration-state-change hover:-translate-y-0.5 hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                </a>
+
+                <a href="https://github.com/dharanishri-s" target="_blank" rel="noopener noreferrer" aria-label="Dharani Shri S. on GitHub" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant bg-surface-container-low text-on-surface-variant transition-transform duration-state-change hover:-translate-y-0.5 hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                  </svg>
+                </a>
+
+                <span class="font-mono text-label-sm text-outline pl-gutter-xs" data-design-text-token="label-sm">Currently Seeking an Entry-Level Software Developer Position</span>
+              </div>
+            </div>
+
+            <!-- Right Portrait Column with Subtle 3D & Floating Architectural Frame -->
+            <div class="lg:col-span-5 flex justify-center lg:justify-end perspective-stage">
+              <div id="portrait-tilt-frame" class="relative w-full max-w-sm animate-portrait-enter tilt-card">
+                <!-- Subtle floating architectural offset border -->
+                <div class="absolute -inset-3 rounded-lg border border-outline-variant pointer-events-none animate-subtle-float" aria-hidden="true"></div>
+                <div class="relative rounded-md overflow-hidden bg-surface-container-low border border-outline-variant">
+                  <img src="images/image_1.png" alt="Portrait of Dharani Shri S., Aspiring Software Developer" class="w-full aspect-[4/5] object-cover object-top block">
+                  <!-- Subtle bottom caption bar -->
+                  <div class="px-gutter-md py-gutter-sm bg-surface-container border-t border-outline-variant flex items-center justify-between">
+                    <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">DHARANI SHRI S.</span>
+                    <span class="font-mono text-label-sm text-primary" data-design-text-token="label-sm">MCA · 8.25 CGPA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT ME -->
+      <section id="about" class="reveal-section border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm md:py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+              <span class="font-mono text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">01 · Profile</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">About Me</h2>
+            </div>
+
+            <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <p class="font-body text-body-lg text-on-surface text-pretty" data-design-text-token="body-lg">
+                  I am an MCA final-year student with a strong foundation in Python, Java, Object-Oriented Programming, Data Structures, Algorithms and DBMS.
+                </p>
+                <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  I am interested in software development, application testing and developing practical technology solutions.
+                </p>
+                <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  I am a quick learner with problem-solving and teamwork skills, seeking an entry-level Software Developer opportunity.
+                </p>
+              </div>
+
+              <!-- Focus Pillars -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-outline-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">Focus 01</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Software Development</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">Focus 02</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Application Testing</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">Focus 03</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Practical Solutions</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. EDUCATION TIMELINE -->
+      <section id="education" class="reveal-section border-b border-outline-variant bg-surface-container-lowest">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm md:py-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+              <span class="font-mono text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">02 · Academic Journey</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Education</h2>
+            </div>
+
+            <div class="lg:col-span-8">
+              <ol class="relative border-l border-outline-variant pl-gutter-lg flex flex-col gap-gutter-xl">
+                <!-- MCA -->
+                <li class="relative">
+                  <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-primary-container border-2 border-surface" aria-hidden="true"></span>
+                  <div class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Master of Computer Applications (MCA)</h3>
+                      <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Holy Cross College</p>
+                    </div>
+                    <span class="self-start sm:self-center px-3 py-1 rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums shrink-0" data-design-text-token="mono-md">CGPA: 8.25/10</span>
+                  </div>
+                </li>
+
+                <!-- B.Sc. -->
+                <li class="relative">
+                  <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-secondary border-2 border-surface" aria-hidden="true"></span>
+                  <div class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Bachelor of Computer Science (B.Sc.)</h3>
+                      <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Seethalakshmi Ramaswami College</p>
+                    </div>
+                    <span class="self-start sm:self-center px-3 py-1 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md tabular-nums shrink-0" data-design-text-token="mono-md">CGPA: 8.26/10</span>
+                  </div>
+                </li>
+
+                <!-- HSC -->
+                <li class="relative">
+                  <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-outline border-2 border-surface" aria-hidden="true"></span>
+                  <div class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">HSC</h3>
+                      <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Savitri Vidhyasala Hindu Girls Higher Secondary School</p>
+                    </div>
+                    <span class="self-start sm:self-center px-3 py-1 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface-variant font-mono text-mono-md tabular-nums shrink-0" data-design-text-token="mono-md">73.8%</span>
+                  </div>
+                </li>
+
+                <!-- SSLC -->
+                <li class="relative">
+                  <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-outline border-2 border-surface" aria-hidden="true"></span>
+                  <div class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">SSLC</h3>
+                      <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">YWCA Matriculation School</p>
+                    </div>
+                    <span class="self-start sm:self-center px-3 py-1 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface-variant font-mono text-mono-md tabular-nums shrink-0" data-design-text-token="mono-md">79.6%</span>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. INTERNSHIPS (All 3 Displayed Separately) -->
+      <section id="internships" class="reveal-section border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm md:py-section-lg">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <span class="font-mono text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">03 · Industry Exposure</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Internships</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Internship 1 -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant transition-colors duration-state-change hover:border-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary uppercase tracking-wider" data-design-text-token="label-sm">30 Hours</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Data Analytics Internship</h3>
+                  <p class="font-body text-body-md text-primary" data-design-text-token="body-md">T4TEQ Software Solutions</p>
+                </header>
+                <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="body-md">Advanced Excel</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="body-md">Power BI</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary-container shrink-0" aria-hidden="true"></span>
+                    <span data-design-text-token="body-md">Python and libraries</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Internship 2 -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant transition-colors duration-state-change hover:border-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary uppercase tracking-wider" data-design-text-token="label-sm">30 Hours</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Sensor Technology Internship</h3>
+                  <p class="font-body text-body-md text-primary" data-design-text-token="body-md">Holy Cross Innovation and Incubation Hub</p>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Completed a 30-hour hands-on internship program focused on sensor technology fundamentals and practical applications.
+                </p>
+              </div>
+            </article>
+
+            <!-- Internship 3 -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant transition-colors duration-state-change hover:border-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary uppercase tracking-wider" data-design-text-token="label-sm">30 Hours</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Generative AI &amp; Application Development Internship Program</h3>
+                  <p class="font-body text-body-md text-primary" data-design-text-token="body-md">Ailaysa Technologies Pvt. Ltd., Chennai</p>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Completed a 30-hour program exploring generative AI workflows and practical application development.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. TECHNICAL SKILLS (No exaggerated percentages) -->
+      <section id="skills" class="reveal-section border-b border-outline-variant bg-surface-container-lowest">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm md:py-section-lg">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <span class="font-mono text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">04 · Capabilities</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Technical Skills</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Programming Languages -->
+            <div class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">code</span>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Programming Languages</h3>
+              </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">Python</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">C</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">Java</span>
+              </div>
+            </div>
+
+            <!-- Core Concepts -->
+            <div class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">hub</span>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Core Concepts</h3>
+              </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">Data Structures &amp; Algorithms</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">DBMS</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">Software Engineering</span>
+              </div>
+            </div>
+
+            <!-- Web Technologies -->
+            <div class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">language</span>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Web Technologies</h3>
+              </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">HTML</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">JavaScript</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">PHP</span>
+              </div>
+            </div>
+
+            <!-- Tools -->
+            <div class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">build</span>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Tools</h3>
+              </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">GitHub</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">Power BI</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">MS Excel</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-3.5 py-1.5 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-mono text-mono-md" data-design-text-token="mono-md">MS PowerPoint</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. RESEARCH AND PROJECTS (01 Research Paper & 02 Smart AI LMS Prominent) -->
+      <section id="research-projects" class="reveal-section border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm md:py-section-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">05 · Selected Works</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Research &amp; Projects</h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+              Select any work to inspect its verified scope, role, and key contributions.
+            </p>
+          </div>
+
+          <!-- Featured Spotlight: 01 Research Paper & 02 Smart AI LMS -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg mb-gutter-lg items-stretch perspective-stage">
+            <!-- 01. International Conference Research Paper -->
+            <!-- COMPONENT: card-action -->
+            <article data-project-id="01" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-md bg-surface-container border border-outline-variant hover:border-primary cursor-pointer">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-3 py-1 rounded-sm bg-secondary-container text-on-secondary-container font-mono text-label-sm uppercase" data-design-text-token="label-sm">01 · Featured Research Paper</span>
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">menu_book</span>
+                </header>
+                <div class="flex flex-col gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">
+                    AI-Powered Smart Hearing Devices for Hearing Support: Intelligent Sound Processing
+                  </h3>
+                  <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                    Presented at an international conference, focusing on AI-based intelligent audio processing for hearing support.
+                  </p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-outline-variant">
+                <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">International Conference Presentation</span>
+                <button type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Inspect</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- 02. Smart AI LMS -->
+            <!-- COMPONENT: card-action -->
+            <article data-project-id="02" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-md bg-surface-container border border-outline-variant hover:border-primary cursor-pointer">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-3 py-1 rounded-sm bg-secondary-container text-on-secondary-container font-mono text-label-sm uppercase" data-design-text-token="label-sm">02 · Featured Platform</span>
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">psychology</span>
+                </header>
+                <div class="flex flex-col gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">
+                    Smart AI LMS – Learning Management System
+                  </h3>
+                  <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                    Developed an AI-powered learning platform providing smart and personalized learning experiences, including learning material management, student progress tracking, and AI-based learning assistance.
+                  </p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-outline-variant">
+                <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">Role: Developer</span>
+                <button type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Inspect</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+
+          <!-- Remaining Projects: 03 – 06 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch perspective-stage">
+            <!-- 03. Institutional Website -->
+            <article data-project-id="03" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tilt-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant hover:border-secondary cursor-pointer">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">03 · Web Development</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Institutional Website</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Developed and implemented a website for the Department of Computer Science to improve departmental information management and accessibility.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                <span class="font-mono text-label-sm text-outline" data-design-text-token="label-sm">Role: Developer</span>
+                <span class="font-label text-label-lg text-primary" data-design-text-token="label-lg">View Details</span>
+              </footer>
+            </article>
+
+            <!-- 04. Student Complaint Management System -->
+            <article data-project-id="04" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tilt-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant hover:border-secondary cursor-pointer">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">04 · Mini Project</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Student Complaint Management System</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Developed a mini project to manage and track student complaints efficiently.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                <span class="font-mono text-label-sm text-outline" data-design-text-token="label-sm">Role: Developer</span>
+                <span class="font-label text-label-lg text-primary" data-design-text-token="label-lg">View Details</span>
+              </footer>
+            </article>
+
+            <!-- 05. Universal Document Converter -->
+            <article data-project-id="05" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tilt-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant hover:border-secondary cursor-pointer">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">05 · Application Testing</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Universal Document Converter</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Contributed to testing by validating frontend and backend file-conversion functionality, identifying errors and checking overall application performance.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                <span class="font-mono text-label-sm text-outline" data-design-text-token="label-sm">Role: Application Tester</span>
+                <span class="font-label text-label-lg text-primary" data-design-text-token="label-lg">View Details</span>
+              </footer>
+            </article>
+
+            <!-- 06. MSP Spare Parts E-Commerce Website -->
+            <article data-project-id="06" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card tilt-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant hover:border-secondary cursor-pointer">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">06 · E-Commerce</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">MSP Spare Parts E-Commerce Website</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Developed an e-commerce website for automobile spare parts, supporting users in browsing and finding relevant spare parts online.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                <span class="font-mono text-label-sm text-outline" data-design-text-token="label-sm">Role: Developer</span>
+                <span class="font-label text-label-lg text-primary" data-design-text-token="label-lg">View Details</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CERTIFICATIONS GALLERY -->
+      <section id="certifications" class="reveal-section border-b border-outline-variant bg-surface-container-lowest">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm md:py-section-lg">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <span class="font-mono text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">06 · Credentials</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Certifications</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Cert 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-10 h-10 rounded-sm bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">workspace_premium</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">Grade A</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Diploma in Information Technology</h3>
+                </div>
+              </div>
+              <p class="font-mono text-label-sm text-outline pt-gutter-sm border-t border-outline-variant" data-design-text-token="label-sm">Verified Qualification</p>
+            </article>
+
+            <!-- Cert 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-10 h-10 rounded-sm bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cloud_done</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">LinkedIn Learning</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Microsoft Azure AI Essentials: Workloads and Machine Learning on Azure</h3>
+                </div>
+              </div>
+              <p class="font-mono text-label-sm text-outline pt-gutter-sm border-t border-outline-variant" data-design-text-token="label-sm">Azure AI &amp; ML</p>
+            </article>
+
+            <!-- Cert 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-surface-container-low border border-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-10 h-10 rounded-sm bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-secondary" data-design-text-token="label-sm">Credly Badge</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">MongoDB Basics for Students</h3>
+                </div>
+              </div>
+              <p class="font-mono text-label-sm text-outline pt-gutter-sm border-t border-outline-variant" data-design-text-token="label-sm">Database Fundamentals</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. CONTACT SECTION -->
+      <section id="contact" class="reveal-section scroll-mt-20">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm md:py-section-lg">
+          <div class="flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm max-w-xl">
+              <span class="font-mono text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">07 · Connect</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Get in Touch</h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Currently Seeking an Entry-Level Software Developer Position. Reach out directly via email or connect on LinkedIn and GitHub.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- Email -->
+              <a href="mailto:dharanishri03@gmail.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-secondary uppercase" data-design-text-token="label-sm">Email</span>
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">mail</span>
+                </div>
+                <span class="font-body text-body-lg text-on-surface break-all" data-design-text-token="body-lg">dharanishri03@gmail.com</span>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com/in/s-dharani-shri-1a3b48416" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-secondary uppercase" data-design-text-token="label-sm">LinkedIn</span>
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">arrow_outward</span>
+                </div>
+                <span class="font-body text-body-lg text-on-surface" data-design-text-token="body-lg">linkedin.com/in/s-dharani-shri-1a3b48416</span>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/dharanishri-s" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-secondary uppercase" data-design-text-token="label-sm">GitHub</span>
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">arrow_outward</span>
+                </div>
+                <span class="font-body text-body-lg text-on-surface" data-design-text-token="body-lg">github.com/dharanishri-s</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-mono text-label-sm text-outline" data-design-text-token="label-sm">© 2026 Dharani Shri S. · Portfolio</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Back to Top</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive Project Detail Modal -->
+  <div id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-project-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-surface-container-lowest/90">
+    <div class="w-full max-w-2xl rounded-md bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <header class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="modal-project-eyebrow" class="font-mono text-label-sm text-primary uppercase" data-design-text-token="label-sm"></span>
+          <h3 id="modal-project-title" class="font-headline text-headline-lg-mobile md:text-headline-md text-on-surface" data-design-text-token="headline-md"></h3>
+        </div>
+        <button id="close-project-modal" type="button" aria-label="Close project details" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-low text-on-surface-variant hover:border-primary hover:text-primary shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="flex flex-col gap-gutter-md">
+        <p id="modal-project-description" class="font-body text-body-lg text-on-surface-variant" data-design-text-token="body-lg"></p>
+        <div class="p-gutter-md rounded bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-xs">
+          <span class="font-mono text-label-sm text-secondary uppercase" data-design-text-token="label-sm">Verified Role &amp; Highlights</span>
+          <p id="modal-project-role" class="font-body text-body-md text-on-surface" data-design-text-token="body-md"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile menu toggle
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', function () {
+          const isHidden = mobileDrawer.hasAttribute('hidden');
+          if (isHidden) {
+            mobileDrawer.removeAttribute('hidden');
+            mobileToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileDrawer.setAttribute('hidden', '');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDrawer.setAttribute('hidden', '');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Gentle cursor-responsive 3D tilt on portrait & project cards (desktop pointer)
+      const tiltElements = document.querySelectorAll('.tilt-card');
+      tiltElements.forEach(function (card) {
+        card.addEventListener('mousemove', function (e) {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = 'rotateX(' + (-y * 5).toFixed(2) + 'deg) rotateY(' + (x * 5).toFixed(2) + 'deg)';
+        });
+        card.addEventListener('mouseleave', function () {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+        });
+      });
+
+      // Project Detail Modal
+      const projectsData = {
+        '01': {
+          eyebrow: '01 · International Conference Research Paper',
+          title: 'AI-Powered Smart Hearing Devices for Hearing Support: Intelligent Sound Processing',
+          description: 'Presented at an international conference, focusing on AI-based intelligent audio processing for hearing support.',
+          role: 'Role: Researcher & Presenter — Focused on AI-based intelligent audio processing concepts for hearing support.'
+        },
+        '02': {
+          eyebrow: '02 · Featured Software Platform',
+          title: 'Smart AI LMS – Learning Management System',
+          description: 'Developed an AI-powered learning platform providing smart and personalized learning experiences, including learning material management, student progress tracking, and AI-based learning assistance.',
+          role: 'Role: Developer — Built learning material management, student progress tracking, and AI-based learning assistance workflows.'
+        },
+        '03': {
+          eyebrow: '03 · Web Development',
+          title: 'Institutional Website',
+          description: 'Developed and implemented a website for the Department of Computer Science to improve departmental information management and accessibility.',
+          role: 'Role: Developer — Implemented departmental information structure and web accessibility.'
+        },
+        '04': {
+          eyebrow: '04 · Mini Project',
+          title: 'Student Complaint Management System',
+          description: 'Developed a mini project to manage and track student complaints efficiently.',
+          role: 'Role: Developer — Designed complaint submission and status tracking workflows.'
+        },
+        '05': {
+          eyebrow: '05 · Application Testing',
+          title: 'Universal Document Converter',
+          description: 'Contributed to testing by validating frontend and backend file-conversion functionality, identifying errors and checking overall application performance.',
+          role: 'Role: Application Tester — Validated frontend/backend file conversion, identified defects, and checked performance.'
+        },
+        '06': {
+          eyebrow: '06 · E-Commerce',
+          title: 'MSP Spare Parts E-Commerce Website',
+          description: 'Developed an e-commerce website for automobile spare parts, supporting users in browsing and finding relevant spare parts online.',
+          role: 'Role: Developer — Built catalog browsing and spare parts discovery online.'
+        }
+      };
+
+      const projectModal = document.getElementById('project-modal');
+      const closeProjectBtn = document.getElementById('close-project-modal');
+      const modalEyebrow = document.getElementById('modal-project-eyebrow');
+      const modalTitle = document.getElementById('modal-project-title');
+      const modalDesc = document.getElementById('modal-project-description');
+      const modalRole = document.getElementById('modal-project-role');
+
+      document.querySelectorAll('.project-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          const id = card.getAttribute('data-project-id');
+          const data = projectsData[id];
+          if (!data || !projectModal) return;
+          modalEyebrow.textContent = data.eyebrow;
+          modalTitle.textContent = data.title;
+          modalDesc.textContent = data.description;
+          modalRole.textContent = data.role;
+          projectModal.removeAttribute('hidden');
+        });
+      });
+
+      if (closeProjectBtn && projectModal) {
+        closeProjectBtn.addEventListener('click', function () {
+          projectModal.setAttribute('hidden', '');
+        });
+        projectModal.addEventListener('click', function (e) {
+          if (e.target === projectModal) projectModal.setAttribute('hidden', '');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
